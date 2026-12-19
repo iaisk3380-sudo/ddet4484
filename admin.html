@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لوحة الإدارة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="admin-page">
+    <header class="admin-header"><a class="brand" href="index.html">تسجيل طلب</a><h1>طلبات المستخدمين</h1><button class="admin-refresh" id="admin-refresh" type="button">تحديث</button></header>
+    <main class="admin-content">
+      <div class="admin-summary"><div><strong id="total-count">0</strong><span>كل الطلبات</span></div><div><strong id="pending-count">0</strong><span>قيد المراجعة</span></div><div><strong id="approved-count">0</strong><span>مكتملة</span></div></div>
+      <div class="request-cards" id="request-cards"></div>
+    </main>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

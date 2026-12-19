@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>رمز التحقق</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="data-page">
+    <header class="topbar">
+      <div class="topbar-actions"><a class="back-button" href="index.html" aria-label="رجوع"><span>›</span></a></div>
+      <a class="brand" href="index.html">إكمال الطلب</a>
+    </header>
+    <main class="page">
+      <form class="data-form" id="request-form" novalidate>
+        <h1>أدخل رمز التحقق</h1>
+        <p class="subtitle">أدخل رمز التحقق الخاص بطلبك لإكمال التسجيل.</p>
+        <label for="request-number">رمز التحقق</label>
+        <div class="field"><span class="field-icon">#</span><input id="request-number" type="text" inputmode="numeric" autocomplete="off" maxlength="20" required /></div>
+        <p class="form-status" id="request-status" role="alert"></p>
+        <button class="next-button" type="submit">إرسال</button>
+      </form>
+    </main>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
